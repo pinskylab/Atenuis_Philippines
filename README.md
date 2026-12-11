@@ -1,4 +1,6 @@
 # Atenuis_Philippines
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25098273.svg)](https://doi.org/10.5281/zenodo.25098273)
+
 This repo uses RADSeq data sequenced from samples of _Acropora cf. tenuis_ corals to explore lanscape genetics in both corals and their algal symbionts.
 All code is associated with the mansucript _Contrasting patterns of seascape genetics in_ Acropora cf. tenuis _and their symbiotic algae_ (under revision). 
 
